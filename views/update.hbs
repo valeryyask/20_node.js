@@ -1,0 +1,14 @@
+{{> list}}
+<form method="POST" class="edit-form">
+    <input type="hidden" name="oldName" value="{{selected.name}}">
+    <div class="inputs">
+        <input type="text" name="name" id="editName" value="{{selected.name}}" required>
+        <input type="text" name="phone" id="editPhone" value="{{selected.phone}}" required>
+    </div>
+    <div class="actions">
+        <button type="submit" formaction="/Update" class="btn">Изменить</button>
+        <button type="submit" formaction="/Delete" id="btnDelete" class="btn">Удалить</button>
+        {{{cancelButton}}}
+    </div>
+</form>
+<script src="/js/script.js"></script>

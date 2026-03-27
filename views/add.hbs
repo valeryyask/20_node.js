@@ -1,0 +1,11 @@
+{{> list}}
+<form action="/Add" method="POST" class="edit-form">
+    <div class="inputs">
+        <input type="text" name="name" placeholder="Фамилия, имя, отчество" required>
+        <input type="text" name="phone" placeholder="Телефон" required>
+    </div>
+    <div class="actions">
+        <button type="submit" class="btn">Добавить</button>
+        {{{cancelButton}}}
+    </div>
+</form>

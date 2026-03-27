@@ -1,0 +1,15 @@
+<div class="list">
+    {{#each contacts}}
+        {{#if ../disabledRows}}
+            <div class="row-btn disabled">
+                <span class="name">{{this.name}}</span>
+                <span class="phone">{{this.phone}}</span>
+            </div>
+        {{else}}
+            <a href="/Update?name={{this.name}}" class="row-btn">
+                <span class="name">{{this.name}}</span>
+                <span class="phone">{{this.phone}}</span>
+            </a>
+        {{/if}}
+    {{/each}}
+</div>

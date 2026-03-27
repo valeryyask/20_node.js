@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; background: #f0f0f0; padding: 20px; }
+.container { background: #fff; padding: 20px; border: 2px solid #333; max-width: 500px; margin: auto; }
+.list { height: 200px; overflow-y: auto; border: 1px solid #ccc; padding: 10px; margin-bottom: 20px; }
+.row-btn { display: flex; justify-content: space-between; padding: 10px; margin-bottom: 5px; background: #e0e0e0; text-decoration: none; color: #000; border: 1px solid #999; }
+.row-btn:hover:not(.disabled) { background: #d0d0d0; cursor: pointer; }
+.disabled { background: #f9f9f9; color: #888; border-color: #ddd; }
+.edit-form .inputs { display: flex; gap: 10px; margin-bottom: 20px; }
+.edit-form input { flex: 1; padding: 10px; border: 1px solid #999; }
+.actions { display: flex; justify-content: center; gap: 10px; }
+.btn { padding: 10px 20px; border: 1px solid #999; background: #fff; cursor: pointer; text-decoration: none; color: #000; text-align: center; }
+.btn:hover { background: #eee; }
+.btn:disabled { color: #ccc; border-color: #eee; cursor: not-allowed; }
+.btn-add { width: 100%; }
